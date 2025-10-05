@@ -1,0 +1,118 @@
+{
+  // editor
+  "editor.fontFamily": "Lilex Nerd Font",
+  "editor.fontSize": 20,
+  "editor.lineHeight": 2,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.fontWeight": "500",
+  "editor.minimap.enabled": false,
+  "editor.fontLigatures": true,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.smoothScrolling": true,
+  "editor.cursorBlinking": "expand",
+
+  // workbench
+  "workbench.colorTheme": "Learn with Sumit - Peace of the eye",
+  "workbench.settings.editor": "json",
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.statusBar.visible": false, // bottom status bar hide
+  "workbench.activityBar.location": "top", // activity bar location top
+  "workbench.settings.applyToAllProfiles": ["editor.cursorBlinking"],
+  "workbench.layoutControl.enabled": false,
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+
+  // explorer
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+
+  // git | project manager
+  "projectManager.git.baseFolders": ["$home/workspace"],
+  "projectManager.sortList": "Recent",
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "git.autofetch": true,
+
+  // terminal
+  "terminal.integrated.fontFamily": "monospace",
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.defaultProfile.osx": "bash",
+  "terminal.integrated.fontSize": 18,
+  "terminal.integrated.fontWeight": "normal",
+
+  // vim
+  "vim.easymotion": true,
+  "vim.incsearch": true,
+  "vim.useSystemClipboard": true,
+  "vim.useCtrlKeys": true,
+  "vim.hlsearch": true,
+  "vim.insertModeKeyBindings": [
+    {
+      "before": ["j", "k"],
+      "after": ["<Esc>"]
+    }
+  ],
+  "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "before": ["<leader>", "d"],
+      "after": ["d", "d"]
+    },
+    {
+      "before": ["<C-n>"],
+      "commands": [":nohl"]
+    },
+    {
+      "before": ["K"],
+      "commands": ["lineBreakInsert"],
+      "silent": true
+    }
+  ],
+  "vim.leader": "<space>",
+  "vim.handleKeys": {
+    "<C-a>": false,
+    "<C-f>": false
+  },
+
+  // formatter per language
+  "[java, python, javascript, c]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  // window
+  "window.menuBarVisibility": "compact",
+  "window.commandCenter": false,
+  "window.customTitleBarVisibility": "windowed",
+
+  // extra
+  "vscode-edge-devtools.webhint": false,
+  "files.autoSave": "afterDelay",
+
+  // eslint
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.fixAll.tslint": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  "eslint.run": "onSave",
+
+  // emmet
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact"
+  },
+
+  // path autocomplete
+  "path-autocomplete.extensionOnImport": true,
+  "path-autocomplete.excludedItems": {
+    "*/.js": {
+      "when": "**"
+    },
+    "*/.jsx": {
+      "when": "**"
+    }
+  },
+
+  // disable default validation
+  "javascript.validate.enable": false,
+  "typescript.validate.enable": false
+}
